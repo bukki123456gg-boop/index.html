@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แนะนำตัว - My Profile</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .profile-img {
+            max-width: 200px;
+            border-radius: 50%;
+            display: block;
+            margin: 20px 0;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .info-list {
+            list-style-type: none;
+            padding: 0;
+        }
+        .info-list li {
+            padding: 8px 0;
+            font-size: 1.1em;
+        }
+        .info-list strong {
+            color: #3498db;
+        }
+        .inspired-img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+        a {
+            color: #3498db;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>ยินดีต้อนรับสู่โปรไฟล์ของฉัน</h1>
+        
+        <h2>ข้อมูลส่วนตัว (Profile)</h2>
+        <img src="https://picsum.photos/200" alt="รูปโปรไฟล์" class="profile-img">
+        
+        <ul class="info-list">
+            <li><strong>ชื่อ-นามสกุล:</strong> สมชาย ตั้งใจเรียน</li>
+            <li><strong>ชื่อเล่น:</strong> เก่ง</li>
+            <li><strong>สาขาวิชา:</strong> วิทยาการคอมพิวเตอร์ (Computer Science)</li>
+            <li><strong>กลุ่มเรียน (Section):</strong> Sec 01</li>
+        </ul>
+
+        <h2>ความรู้สึกและเป้าหมาย</h2>
+        
+        <h3>เหตุผลที่อยากเรียน Full Stack Web Development</h3>
+        <p>เพราะการทำเว็บในปัจจุบันไม่ได้จำกัดอยู่แค่ความสวยงามหน้าบ้าน (Frontend) แต่การเข้าใจระบบหลังบ้าน (Backend) และการจัดการฐานข้อมูล จะช่วยให้เราสามารถสร้างสรรค์ Web Application ที่ใช้งานได้จริงและตอบโจทย์ผู้ใช้ได้อย่างสมบูรณ์แบบ เทคโนโลยีนี้เปลี่ยนแปลงตลอดเวลาทำให้ท้าทายและน่าสนุกครับ</p>
+
+        <h3>ความคาดหวังต่อวิชานี้</h3>
+        <p>คาดหวังว่าจะได้เข้าใจกระบวนการพัฒนาเว็บไซต์ตั้งแต่เริ่มต้นจนสามารถ Deploy ขึ้นระบบจริงได้ ได้ฝึกฝนการเขียนโค้ดที่เป็นระบบ และสามารถนำความรู้ไปต่อยอดในการทำโปรเจกต์จบ หรือใช้สมัครงานในอนาคตได้จริง</p>
+
+        <h3>จุดอ่อนที่ต้องพัฒนาและแนวทางการปรับปรุง</h3>
+        <p>จุดอ่อนของผมในตอนนี้คือเรื่อง <strong>Logic ในการแก้ปัญหาซับซ้อนและการจัดการกับ Asynchronous Programming</strong> บางครั้งยังสับสนเวลาต้องเชื่อมต่อ API หลายๆ ตัว แนวทางการพัฒนาคือ การฝึกเขียนโค้ดสม่ำเสมอทุกวัน (Daily Coding) รวมถึงการแกะโค้ดจากโปรเจกต์ Open Source และเข้าชุมชนนักพัฒนาเพื่อศึกษาแนวคิดจากผู้มีประสบการณ์</p>
+
+        <h2>แรงบันดาลใจ (Inspiration)</h2>
+        <p>เว็บไซต์ที่ชื่นชอบและได้รับแรงบันดาลใจ: <a href="https://github.com" target="_blank">GitHub.com</a></p>
+        
+        <p><strong>ภาพเทคโนโลยีที่น่าสนใจ:</strong></p>
+        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800" alt="ภาพโค้ดคอมพิวเตอร์" class="inspired-img">
+    </div>
+
+</body>
+</html>
